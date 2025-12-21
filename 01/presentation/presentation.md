@@ -1,8 +1,8 @@
 ---
 ## Front matter
 lang: ru-RU
-title: Администрирование сетевых подсистем
-subtitle: Подготовка лабораторного стенда с использованием Vagrant
+title: Сетевые технологии
+subtitle: Изучение методов анализа сигналов в среде Octave
 author:
   - Диденко Дмитрий
 institute:
@@ -28,71 +28,138 @@ header-includes:
 
 ## Цель работы
 
-Изучить методы анализа сигналов в среде Octave:  
-- построение сложных сигналов,  
-- спектральное разложение,  
-- амплитудная модуляция,  
-- кодирование и самосинхронизация.
+Изучить методы анализа сигналов в среде Octave  
+
+- построение сложных сигналов
+
+- спектральное разложение
+
+- амплитудная модуляция
+
+- кодирование и самосинхронизация
 
 # Практическая часть
 
 ## Построение функций
 
-Пример построения синусоиды и косинусоиды, сложенных с гармониками:
+Пример построения синусоиды и косинусоиды, сложенных с гармониками
 
 ![Графики синуса и косинуса](work/plot-sin2.png)
 
 ## Разложение меандра
 
-Разложение импульсного сигнала в ряд Фурье:  
+Разложение импульсного сигнала в ряд Фурье 
 - использованы нечётные гармоники,  
 - при увеличении числа членов форма приближается к прямоугольному сигналу.
 
 ![Меандры с разным числом гармоник](work/meandr.png)
+
+## Разложение меандра
+
 ![Меандры с разным числом гармоник](work/meandr2.png)
+
 ## Спектры сигналов
 
-Сравнение сигналов с частотами 10 и 40 Гц и их сумма:
+Сравнение сигналов с частотами 10 и 40 Гц и их сумма
 
-![Спектры сигналов](work\spectre1\signal\spectre.png)
-![Спектры сигналов](work\spectre1\spectre\spectre.png)
-![Спектры сигналов](work\spectre1\spectre\spectre_fix.png)
+![Спектры сигналов](work/spectre1/signal/spectre.png)
+
+## Разложение меандра
+
+![Спектры сигналов](work/spectre1/spectre/spectre.png)
+
+## Разложение меандра
+
+![Спектры сигналов](work/spectre1/spectre/spectre_fix.png)
+
 ## Cумма сигналов
-![Спектры сигналов](work\spectr_sum\signal\spectre_sum.png)
-## Cпектр суммы сигналов
-![Спектры сигналов](work\spectr_sum\spectre\spectre_sum.png)
 
+![Спектры сигналов](work/spectr_sum/signal/spectre_sum.png)
+
+## Cпектр суммы сигналов
+
+![Спектры сигналов](work/spectr_sum/spectre/spectre_sum.png)
 
 ## Амплитудная модуляция
-![АМ-сигнал](work\modulation\signal\am.png)
-![АМ-сигнал](work\modulation\spectre\am.png)
 
+![АМ-сигнал](work/modulation/signal/am.png)
+
+## Амплитудная модуляция
+
+![АМ-сигнал](work/modulation/spectre/am.png)
 
 ## Кодирование сигнала
-![АМ-сигнал](work\coding\signal\unipolar.png)
-![АМ-сигнал](work\coding\signal\ami.png)
-![АМ-сигнал](work\coding\signal\bipolarnrz.png)
-![АМ-сигнал](work\coding\signal\bipolarrz.png)
-![АМ-сигнал](work\coding\signal\manchester.png)
-![АМ-сигнал](work\coding\signal\diffmanc.png)
 
-# Синхронизированые
-![АМ-сигнал](work\coding\sync\unipolar.png)
-![АМ-сигнал](work\coding\sync\ami.png)
-![АМ-сигнал](work\coding\sync\bipolarnrz.png)
-![АМ-сигнал](work\coding\sync\bipolarrz.png)
-![АМ-сигнал](work\coding\sync\manchester.png)
-![АМ-сигнал](work\coding\sync\diffmanc.png)
+![АМ-сигнал](work/coding/signal/unipolar.png)
+
+## Кодирование сигнала
+
+![АМ-сигнал](work/coding/signal/ami.png)
+
+## Кодирование сигнала
+
+![АМ-сигнал](work/coding/signal/bipolarnrz.png)
+
+## Кодирование сигнала
+
+![АМ-сигнал](work/coding/signal/bipolarrz.png)
+
+## Кодирование сигнала
+
+![АМ-сигнал](work/coding/signal/manchester.png)
+
+## Кодирование сигнала
+
+![АМ-сигнал](work/coding/signal/diffmanc.png)
+
+## Синхронизированые
+
+![АМ-сигнал](work/coding/sync/unipolar.png)
+
+## Синхронизированые
+
+![АМ-сигнал](work/coding/sync/ami.png)
+
+## Синхронизированые
+
+![АМ-сигнал](work/coding/sync/bipolarnrz.png)
+
+## Синхронизированые
+
+![АМ-сигнал](work/coding/sync/bipolarrz.png)
+
+##Синхронизированые
+
+![АМ-сигнал](work/coding/sync/manchester.png)
+
+## Синхронизированые
+
+![АМ-сигнал](work/coding/sync/diffmanc.png)
 
 ## Спектры закодированных сигналов
 
-Сравнение различных методов кодирования по спектральным свойствам:
+Сравнение различных методов кодирования по спектральным свойствам
 
 ![Спектр Манчестер](work/coding/spectre/unipolar.png)
+
+## Спектры закодированных сигналов
+
 ![Спектр Манчестер](work/coding/spectre/ami.png)
+
+## Спектры закодированных сигналов
+
 ![Спектр Манчестер](work/coding/spectre/bipolarnrz.png)
+
+## Спектры закодированных сигналов
+
 ![Спектр Манчестер](work/coding/spectre/bipolarrz.png)
+
+## Спектры закодированных сигналов
+
 ![Спектр Манчестер](work/coding/spectre/manchester.png)
+
+## Спектры закодированных сигналов
+
 ![Спектр Манчестер](work/coding/spectre/diffmanc.png)
 
 # Выводы
